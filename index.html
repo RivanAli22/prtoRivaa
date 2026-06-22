@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rivan Sakr — UI/UX Designer portfolio showcasing design work, skills, and experience.">
+  <title>Rivan Sakr | UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">RS</div>
+      <div class="loader-bar">
+        <span class="loader-progress"></span>
+      </div>
+      <p class="loader-text">Loading Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav-logo">Rivan<span>Sakr</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Me</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#work" class="nav-link">My Work</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="hero-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+      </div>
+      <div class="container hero-container">
+        <div class="hero-content fade-up">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Rivan Sakr</h1>
+          <p class="hero-subtitle">UI/UX Designer</p>
+          <p class="hero-description">
+            I am a beginner UI/UX Designer passionate about creating beautiful, user-centered digital experiences. I enjoy solving problems, designing intuitive interfaces, and continuously improving my skills.
+          </p>
+          <div class="hero-buttons">
+            <a href="assets/cv.pdf" class="btn btn-primary" download>
+              <i class="fas fa-download"></i>
+              Download CV
+            </a>
+            <a href="#work" class="btn btn-outline">
+              <i class="fas fa-briefcase"></i>
+              View Projects
+            </a>
+          </div>
+        </div>
+        <div class="hero-image slide-right">
+          <div class="hero-image-wrapper">
+            <div class="hero-image-ring"></div>
+            <div class="hero-image-circle">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face" alt="Rivan Sakr — UI/UX Designer">
+            </div>
+            <div class="hero-decor decor-1"><i class="fas fa-palette"></i></div>
+            <div class="hero-decor decor-2"><i class="fas fa-pen-nib"></i></div>
+            <div class="hero-decor decor-3"><i class="fas fa-layer-group"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-tag">Get to know me</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text slide-left">
+            <p>
+              I am a passionate UI/UX Designer with skills in user-centered design and digital experiences. I completed professional training at the National Telecommunication Institute (NTI) and earned a UI/UX diploma from Eraasoft. I graduated from the Faculty of Science, Zagazig University, Computer Science Department. I have experience using Figma, creating Wireframes, and building Interactive Prototypes.
+            </p>
+          </div>
+          <div class="about-cards slide-right">
+            <div class="info-card glass-card">
+              <div class="info-card-icon"><i class="fas fa-graduation-cap"></i></div>
+              <h3>Education</h3>
+              <p>Computer Science graduate with UI/UX diploma & NTI training.</p>
+            </div>
+            <div class="info-card glass-card">
+              <div class="info-card-icon"><i class="fas fa-pencil-ruler"></i></div>
+              <h3>Design Focus</h3>
+              <p>User-centered design, wireframes & interactive prototypes.</p>
+            </div>
+            <div class="info-card glass-card">
+              <div class="info-card-icon"><i class="fas fa-figma"></i></div>
+              <h3>Tools</h3>
+              <p>Proficient in Figma for modern UI/UX workflows.</p>
+            </div>
+            <div class="info-card glass-card">
+              <div class="info-card-icon"><i class="fas fa-lightbulb"></i></div>
+              <h3>Passion</h3>
+              <p>Creating intuitive, beautiful digital experiences.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-tag">My Journey</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item fade-up">
+            <div class="timeline-marker">
+              <i class="fas fa-user-graduate"></i>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2024</span>
+              <h3>Faculty of Science, Zagazig University</h3>
+              <p class="timeline-detail"><strong>Department:</strong> Computer Science</p>
+              <p class="timeline-detail"><strong>Graduation Year:</strong> 2024</p>
+              <p class="timeline-detail"><strong>Grade:</strong> Good</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-tag">Career Path</span>
+          <h2 class="section-title">Experience</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item slide-left">
+            <div class="timeline-marker"><i class="fas fa-certificate"></i></div>
+            <div class="timeline-content glass-card">
+              <h3>Certificate from Zagazig University</h3>
+              <p>Academic certification from Faculty of Science.</p>
+            </div>
+          </div>
+          <div class="timeline-item slide-right">
+            <div class="timeline-marker"><i class="fas fa-award"></i></div>
+            <div class="timeline-content glass-card">
+              <h3>Diploma from Eraasoft</h3>
+              <p>Professional UI/UX Design diploma program.</p>
+              <a href="https://drive.google.com/open?id=12mUEQROOQ1OQSoCq1UvWoOrpgZFFR13x&usp=drive_fs" target="_blank" rel="noopener noreferrer" class="cert-link">
+                View Certificate <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <div class="timeline-item slide-left">
+            <div class="timeline-marker"><i class="fas fa-chalkboard-teacher"></i></div>
+            <div class="timeline-content glass-card">
+              <h3>Training from Elvivo</h3>
+              <p>Hands-on UI/UX design training program.</p>
+              <a href="https://drive.google.com/open?id=1FF_ydMNTd__MJAQH6kpsGcBaB5P9masi&usp=drive_fs" target="_blank" rel="noopener noreferrer" class="cert-link">
+                View Certificate <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <div class="timeline-item slide-right">
+            <div class="timeline-marker"><i class="fas fa-medal"></i></div>
+            <div class="timeline-content glass-card">
+              <h3>Certificate from National Telecommunication Institute (NTI)</h3>
+              <p>Professional training in UI/UX design.</p>
+            </div>
+          </div>
+          <div class="timeline-item slide-left">
+            <div class="timeline-marker"><i class="fas fa-briefcase"></i></div>
+            <div class="timeline-content glass-card">
+              <h3>2 Years of Experience in UI/UX Design</h3>
+              <p>Building user-centered digital products and interfaces.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-tag">What I Know</span>
+          <h2 class="section-title">Skills</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card glass-card zoom-in" data-progress="90">
+            <div class="skill-icon"><i class="fas fa-paint-brush"></i></div>
+            <h3>UI Design</h3>
+            <div class="progress-bar"><span class="progress-fill"></span></div>
+            <span class="progress-value">90%</span>
+          </div>
+          <div class="skill-card glass-card zoom-in" data-progress="85">
+            <div class="skill-icon"><i class="fas fa-users"></i></div>
+            <h3>UX Design</h3>
+            <div class="progress-bar"><span class="progress-fill"></span></div>
+            <span class="progress-value">85%</span>
+          </div>
+          <div class="skill-card glass-card zoom-in" data-progress="80">
+            <div class="skill-icon"><i class="fas fa-search"></i></div>
+            <h3>UX Researcher</h3>
+            <div class="progress-bar"><span class="progress-fill"></span></div>
+            <span class="progress-value">80%</span>
+          </div>
+          <div class="skill-card glass-card zoom-in" data-progress="88">
+            <div class="skill-icon"><i class="fas fa-brain"></i></div>
+            <h3>Design Thinking</h3>
+            <div class="progress-bar"><span class="progress-fill"></span></div>
+            <span class="progress-value">88%</span>
+          </div>
+          <div class="skill-card glass-card zoom-in" data-progress="75">
+            <div class="skill-icon"><i class="fas fa-poll"></i></div>
+            <h3>Surveys & Google Forms</h3>
+            <div class="progress-bar"><span class="progress-fill"></span></div>
+            <span class="progress-value">75%</span>
+          </div>
+          <div class="skill-card glass-card zoom-in" data-progress="82">
+            <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div>
+            <h3>Responsive Design</h3>
+            <div class="progress-bar"><span class="progress-fill"></span></div>
+            <span class="progress-value">82%</span>
+          </div>
+          <div class="skill-card glass-card zoom-in" data-progress="86">
+            <div class="skill-icon"><i class="fas fa-project-diagram"></i></div>
+            <h3>User Flow Design</h3>
+            <div class="progress-bar"><span class="progress-fill"></span></div>
+            <span class="progress-value">86%</span>
+          </div>
+          <div class="skill-card glass-card zoom-in" data-progress="92">
+            <div class="skill-icon"><i class="fab fa-figma"></i></div>
+            <h3>Figma Basics</h3>
+            <div class="progress-bar"><span class="progress-fill"></span></div>
+            <span class="progress-value">92%</span>
+          </div>
+          <div class="skill-card glass-card zoom-in" data-progress="78">
+            <div class="skill-icon"><i class="fab fa-figma"></i></div>
+            <h3>Figma Advanced</h3>
+            <div class="progress-bar"><span class="progress-fill"></span></div>
+            <span class="progress-value">78%</span>
+          </div>
+          <div class="skill-card glass-card zoom-in" data-progress="88">
+            <div class="skill-icon"><i class="fas fa-drafting-compass"></i></div>
+            <h3>Wireframing</h3>
+            <div class="progress-bar"><span class="progress-fill"></span></div>
+            <span class="progress-value">88%</span>
+          </div>
+          <div class="skill-card glass-card zoom-in" data-progress="84">
+            <div class="skill-icon"><i class="fas fa-cube"></i></div>
+            <h3>Prototyping</h3>
+            <div class="progress-bar"><span class="progress-fill"></span></div>
+            <span class="progress-value">84%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Work -->
+    <section class="work section" id="work">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">My Work</h2>
+        </div>
+        <div class="work-grid">
+          <article class="project-card glass-card fade-up">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop" alt="E-Commerce App UI">
+            </div>
+            <div class="project-content">
+              <h3>E-Commerce App UI</h3>
+              <p>Modern mobile shopping experience with intuitive navigation and clean product layouts.</p>
+              <div class="tool-badges">
+                <span class="tool-badge"><i class="fab fa-figma"></i> Figma</span>
+                <span class="tool-badge"><i class="fas fa-robot"></i> ChatGPT</span>
+              </div>
+              <a href="https://www.behance.net/rivansakr" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card glass-card fade-up">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1559028012-481c04fa7021?w=600&h=400&fit=crop" alt="Healthcare Dashboard">
+            </div>
+            <div class="project-content">
+              <h3>Healthcare Dashboard</h3>
+              <p>Patient management dashboard with data visualization and accessible UI patterns.</p>
+              <div class="tool-badges">
+                <span class="tool-badge"><i class="fab fa-figma"></i> Figma</span>
+                <span class="tool-badge"><i class="fas fa-images"></i> Freepik</span>
+              </div>
+              <a href="https://www.behance.net/rivansakr" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card glass-card fade-up">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" alt="Food Delivery App">
+            </div>
+            <div class="project-content">
+              <h3>Food Delivery App</h3>
+              <p>User-friendly food ordering app with smooth checkout flow and order tracking.</p>
+              <div class="tool-badges">
+                <span class="tool-badge"><i class="fab fa-figma"></i> Figma</span>
+                <span class="tool-badge"><i class="fas fa-robot"></i> ChatGPT</span>
+                <span class="tool-badge"><i class="fas fa-images"></i> Freepik</span>
+              </div>
+              <a href="https://www.behance.net/rivansakr" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card glass-card fade-up">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="Finance App Redesign">
+            </div>
+            <div class="project-content">
+              <h3>Finance App Redesign</h3>
+              <p>Banking app redesign focused on clarity, trust, and simplified financial management.</p>
+              <div class="tool-badges">
+                <span class="tool-badge"><i class="fab fa-figma"></i> Figma</span>
+              </div>
+              <a href="https://www.behance.net/rivansakr" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card glass-card fade-up">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop" alt="Travel Booking Platform">
+            </div>
+            <div class="project-content">
+              <h3>Travel Booking Platform</h3>
+              <p>End-to-end travel booking experience with search, filters, and booking confirmation.</p>
+              <div class="tool-badges">
+                <span class="tool-badge"><i class="fab fa-figma"></i> Figma</span>
+                <span class="tool-badge"><i class="fas fa-images"></i> Freepik</span>
+              </div>
+              <a href="https://www.behance.net/rivansakr" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card glass-card fade-up">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=400&fit=crop" alt="SaaS Landing Page">
+            </div>
+            <div class="project-content">
+              <h3>SaaS Landing Page</h3>
+              <p>Premium landing page design for a productivity SaaS product with conversion focus.</p>
+              <div class="tool-badges">
+                <span class="tool-badge"><i class="fab fa-figma"></i> Figma</span>
+                <span class="tool-badge"><i class="fas fa-robot"></i> ChatGPT</span>
+              </div>
+              <a href="https://www.behance.net/rivansakr" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Reviews -->
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">Client Reviews</h2>
+        </div>
+        <div class="reviews-slider fade-up">
+          <div class="reviews-track" id="reviewsTrack">
+            <div class="review-card glass-card">
+              <div class="review-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">"Rivan has a great eye for design and pays attention to every detail. The project exceeded my expectations."</p>
+              <div class="review-author">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" alt="Sarah Ahmed">
+                <div>
+                  <h4>Sarah Ahmed</h4>
+                  <span>Product Manager</span>
+                </div>
+              </div>
+            </div>
+            <div class="review-card glass-card">
+              <div class="review-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">"Professional, creative, and easy to communicate with. I highly recommend working with Rivan."</p>
+              <div class="review-author">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="Mohamed Ali">
+                <div>
+                  <h4>Mohamed Ali</h4>
+                  <span>Startup Founder</span>
+                </div>
+              </div>
+            </div>
+            <div class="review-card glass-card">
+              <div class="review-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">"Excellent UI/UX skills and delivered a clean and user-friendly design."</p>
+              <div class="review-author">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="Mona Hassan">
+                <div>
+                  <h4>Mona Hassan</h4>
+                  <span>Marketing Director</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="reviews-dots" id="reviewsDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-tag">Reach Out</span>
+          <h2 class="section-title">Let's Connect</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card glass-card slide-left">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <h3>Email</h3>
+            <p id="emailText">rivansakr22@gmail.com</p>
+            <button class="copy-btn" data-copy="rivansakr22@gmail.com" aria-label="Copy email">
+              <i class="fas fa-copy"></i> Copy
+            </button>
+          </div>
+          <div class="contact-card glass-card fade-up">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <h3>Phone</h3>
+            <p id="phoneText">01114672418</p>
+            <button class="copy-btn" data-copy="01114672418" aria-label="Copy phone">
+              <i class="fas fa-copy"></i> Copy
+            </button>
+          </div>
+          <div class="contact-card glass-card slide-right">
+            <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+            <h3>LinkedIn</h3>
+            <p>Rivan Abdelmenem</p>
+            <a href="https://www.linkedin.com/in/rivan-abdelmenem-b81a98360" target="_blank" rel="noopener noreferrer" class="btn btn-sm">
+              Visit Profile <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+          <div class="contact-card glass-card fade-up">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <h3>Location</h3>
+            <p>Egypt, Zagazig</p>
+          </div>
+        </div>
+        <div class="social-links fade-up">
+          <a href="mailto:rivansakr22@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://www.linkedin.com/in/rivan-abdelmenem-b81a98360" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.behance.net/rivansakr" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+          <a href="tel:01114672418" class="social-link" aria-label="Phone"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Rivan Sakr. All Rights Reserved.</p>
+      <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">Copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
